@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Marwa Gillani studies finance and information systems at the University of Maryland and has experience in operations and data analysis.">
+  <title>Marwa Gillani | Résumé</title>
+  <!-- Design reference: Figma Community, Clean Personal Resume, file 1495248085295405720. -->
+  <script>
+    (() => {
+      try {
+        const theme = localStorage.getItem('marwa-resume-theme');
+        if (theme === 'light' || theme === 'dark') {
+          document.documentElement.dataset.theme = theme;
+        }
+      } catch {
+        // The site can still change themes when browser storage is unavailable.
+      }
+    })();
+  </script>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f8f9fc;
+      --ink: #20263b;
+      --muted: #4e586e;
+      --accent: #333b85;
+      --rule: #dbe0eb;
+      --surface: #fff;
+      --portrait: #e9ebfb;
+      background: var(--paper);
+      color: var(--ink);
+      font: 100%/1.65 system-ui, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme]) {
+        color-scheme: dark;
+        --paper: #171925;
+        --ink: #f1f2f9;
+        --muted: #bec4d7;
+        --accent: #c5c9ff;
+        --rule: #41465c;
+        --surface: #222537;
+        --portrait: #34375c;
+      }
+    }
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --paper: #171925;
+      --ink: #f1f2f9;
+      --muted: #bec4d7;
+      --accent: #c5c9ff;
+      --rule: #41465c;
+      --surface: #222537;
+      --portrait: #34375c;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    a { color: var(--accent); text-underline-offset: .22em; }
+    a:hover { text-decoration-thickness: .14em; }
+    :is(a, button):focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+    .wrap { width: min(100% - 2.5rem, 66rem); margin-inline: auto; }
+    .skip { position: absolute; left: 1rem; top: -5rem; padding: .6rem 1rem; background: var(--surface); }
+    .skip:focus { top: 1rem; }
+    header { border-bottom: 1px solid var(--rule); background: var(--surface); }
+    .top { display: flex; justify-content: space-between; align-items: center; gap: .75rem 2rem; padding-block: 1rem; }
+    .brand { font-weight: 750; text-decoration: none; }
+    nav { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem 1.25rem; }
+    nav a { display: inline-flex; align-items: center; min-height: 2.75rem; font-size: .9375rem; font-weight: 600; }
+    .theme-toggle { min-height: 2.75rem; border: 1px solid var(--accent); border-radius: .5rem; background: var(--surface); color: var(--accent); padding: .35rem .75rem; font: 600 .9375rem system-ui, sans-serif; cursor: pointer; }
+    .theme-toggle[aria-pressed="true"] { background: var(--accent); color: var(--surface); }
+    .hero { padding-block: clamp(3rem, 8vw, 6rem); display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 2rem; }
+    .hero p { max-width: 57ch; }
+    .eyebrow { color: var(--accent); font-size: .9375rem; font-weight: 700; }
+    h1, h2, h3, p { margin: 0; }
+    h1, h2 { font-family: Georgia, serif; font-weight: 500; line-height: 1.06; }
+    h1 { font-size: clamp(2.9rem, 8vw, 6.4rem); letter-spacing: -.062em; margin: .35rem 0 .9rem; }
+    .intro { color: var(--muted); font-size: 1.13rem; }
+    .hero-link { display: inline-flex; align-items: center; min-height: 2.75rem; margin-top: 1rem; font-weight: 700; }
+    .headshot {
+      display: block;
+      width: clamp(10rem, 21vw, 16rem);
+      max-width: 100%;
+      height: auto;
+      padding: .35rem;
+      border: 1px solid var(--rule);
+      border-radius: 1.15rem;
+      background: var(--portrait);
+    }
+    .section { display: grid; grid-template-columns: 13rem 1fr; gap: 1.25rem 2rem; padding-block: clamp(2rem, 5vw, 3.75rem); border-top: 1px solid var(--rule); }
+    h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); letter-spacing: -.035em; }
+    h3 { font-size: 1.13rem; line-height: 1.35; }
+    .case-study { background: var(--surface); border: 1px solid var(--rule); border-radius: .85rem; padding: clamp(1.15rem, 4vw, 2rem); }
+    .case-study h3 { font-size: clamp(1.25rem, 3vw, 1.65rem); }
+    .case-study .detail { max-width: 65ch; }
+    .metrics { display: flex; flex-wrap: wrap; gap: .75rem 2rem; margin: 1.25rem 0; padding: 1rem 0; border-block: 1px solid var(--rule); list-style: none; }
+    .metrics li { color: var(--muted); }
+    .metrics strong { display: block; color: var(--accent); font-size: 1.5rem; line-height: 1.2; }
+    .entry + .entry { margin-top: 1.4rem; padding-top: 1.4rem; border-top: 1px solid var(--rule); }
+    .entry-heading { display: flex; justify-content: space-between; align-items: start; gap: .3rem 1rem; }
+    .date { color: var(--muted); white-space: nowrap; font-size: .9375rem; }
+    .org { margin-top: .2rem; color: var(--accent); font-weight: 650; }
+    .detail { margin-top: .55rem; color: var(--muted); }
+    dl { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 0; }
+    dl div { background: var(--surface); border: 1px solid var(--rule); border-radius: .55rem; padding: 1rem; }
+    dt { font-weight: 700; }
+    dd { color: var(--muted); margin: .35rem 0 0; }
+    footer { border-top: 1px solid var(--rule); }
+    .bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .75rem; padding-block: 1.4rem; }
+    .bottom a { display: inline-flex; min-height: 2.75rem; align-items: center; }
+    @media (max-width: 43rem) {
+      .top { align-items: flex-start; flex-direction: column; }
+      .section { grid-template-columns: 1fr; }
+      .hero { grid-template-columns: 1fr; }
+      .headshot { width: min(10rem, 55vw); }
+      .entry-heading { flex-direction: column; }
+      .date { white-space: normal; }
+      dl { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="#top">Marwa Gillani</a>
+      <nav aria-label="Résumé sections">
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <button class="theme-toggle" type="button" aria-pressed="false" hidden>Dark mode</button>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap" tabindex="-1">
+    <section class="hero" aria-labelledby="name">
+      <div>
+        <p class="eyebrow">Finance &amp; Information Systems</p>
+        <h1 id="name">Marwa Gillani</h1>
+        <p class="intro">I study finance and information systems at the University of Maryland’s Robert H. Smith School of Business. I’ve used Python to find patterns in employee feedback and Excel to track how students engage with career programs.</p>
+        <a class="hero-link" href="#featured-work">Explore my featured work</a>
+      </div>
+      <img class="headshot" src="portrait.jpg" width="600" height="840" alt="Portrait of Marwa Gillani">
+    </section>
+    <section class="section" id="featured-work" aria-labelledby="featured-work-title">
+      <h2 id="featured-work-title">Featured work</h2>
+      <article class="case-study">
+        <h3>Finding patterns in fulfillment center feedback</h3>
+        <p class="org">Extern · Amazon Fulfillment Center project</p>
+        <p class="detail">I used Python and sentiment analysis to look for recurring issues in employee reviews. I then grouped qualitative feedback by theme and compared concerns across roles, including burnout and lack of recognition.</p>
+        <ul class="metrics" aria-label="Research scope">
+          <li><strong>500+</strong> reviews analyzed</li>
+          <li><strong>300+</strong> reviews coded by theme</li>
+          <li><strong>8</strong> themes identified</li>
+        </ul>
+        <p class="detail">I turned those findings into a briefing and presented recommendations for addressing the concerns raised in the reviews.</p>
+      </article>
+    </section>
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <div>
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>Operational Strategy Extern</h3>
+            <p class="date">Jun–Sep 2026</p>
+          </div>
+          <p class="org">Extern · Amazon Fulfillment Center project</p>
+          <p class="detail">Researched operational risks and communication gaps, then presented recommendations based on employee feedback.</p>
+        </article>
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>Business Operations Associate</h3>
+            <p class="date">Jun–Dec 2025</p>
+          </div>
+          <p class="org">Frederick Community College · Office of Career and Academic Planning</p>
+          <p class="detail">Coordinated logistics for 15+ career programs and maintained 100+ job postings and employer profiles in Handshake. Used Excel to track attendance, employer contacts, and student engagement.</p>
+        </article>
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>Youth Program Development Coordinator</h3>
+            <p class="date">Aug 2024–Jan 2025</p>
+          </div>
+          <p class="org">YMCA</p>
+          <p class="detail">Supervised 15–25 students, planned STEM and creative activities, and communicated with families and school staff.</p>
+        </article>
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>Shift Supervisor</h3>
+            <p class="date">Aug 2022–Mar 2023</p>
+          </div>
+          <p class="org">Middletown BP, Inc.</p>
+          <p class="detail">Oversaw store openings and closings, trained staff, and handled daily register reconciliation.</p>
+        </article>
+      </div>
+    </section>
+    <section class="section" id="education" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <div>
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>University of Maryland, College Park</h3>
+            <p class="date">Expected Dec 2027</p>
+          </div>
+          <p class="org">Robert H. Smith School of Business</p>
+          <p class="detail">B.S. in Finance and Information Systems</p>
+        </article>
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>Frederick Community College</h3>
+            <p class="date">Dec 2025</p>
+          </div>
+          <p class="detail">A.A. in Business Administration</p>
+        </article>
+      </div>
+    </section>
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Skills</h2>
+      <dl>
+        <div><dt>Data &amp; analytics</dt><dd>Python, SQL, Tableau, data visualization, sentiment analysis, qualitative analysis</dd></div>
+        <div><dt>Microsoft Office</dt><dd>Excel, PowerPoint, Word, Access, Teams</dd></div>
+        <div><dt>Business operations</dt><dd>Process improvement, research, risk identification, presentations</dd></div>
+        <div><dt>Languages</dt><dd>English, Urdu, Arabic, and Hindi. Limited working proficiency in Spanish.</dd></div>
+      </dl>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap bottom"><span>Marwa Gillani</span><a href="#top">Back to top</a></div>
+  </footer>
+  <script>
+    const themeToggle = document.querySelector('.theme-toggle');
+    const systemTheme = matchMedia('(prefers-color-scheme: dark)');
+
+    function updateThemeToggle() {
+      const savedTheme = document.documentElement.dataset.theme;
+      const isDark = savedTheme ? savedTheme === 'dark' : systemTheme.matches;
+      themeToggle.setAttribute('aria-pressed', String(isDark));
+    }
+
+    themeToggle.addEventListener('click', () => {
+      const nextTheme = themeToggle.getAttribute('aria-pressed') === 'true' ? 'light' : 'dark';
+      document.documentElement.dataset.theme = nextTheme;
+      try {
+        localStorage.setItem('marwa-resume-theme', nextTheme);
+      } catch {
+        // The selected theme remains active for the current page.
+      }
+      updateThemeToggle();
+    });
+
+    systemTheme.addEventListener('change', updateThemeToggle);
+    updateThemeToggle();
+    themeToggle.hidden = false;
+  </script>
+</body>
+</html>
